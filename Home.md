@@ -14,7 +14,7 @@ Each Feature folders have
 
 
 +++++++++++++++++++++++++++++++++++++++++
-Dependencies
+     Dependencies
 +++++++++++++++++++++++++++++++++++++++++
 - Python 3
 - All the modules mentioned in the requirements.txt
