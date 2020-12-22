@@ -23,8 +23,8 @@ In order to run all the tests that are present currently out of the box, just ru
 **Configurations:**
 Tests can have customized tags in the feature file in order to create group of tests for specific purpose.
 ` @regression_test`
-  `Scenario Outline: When User Passed Partial city name, the API returns all the locations with partially matching names.`
-    `Given User Searches for a location`
+`Scenario Outline: When User Passed Partial city name, the API returns all the locations with partially matching names.`
+`Given User Searches for a location`
 
 Modification Can be done in _RunWithReports.py_
 `tagOptions = ' --tags=regression_test '`
