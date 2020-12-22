@@ -6,7 +6,7 @@ The framework is created in such a way that there is a separate feature folder f
 - Location Search (Currently implemented with 3 automated scenarios)
 - Location (Will be implemented very soon)
 - Location Day (Will be implemented very soon)
-Manual Scenarios are present in Task 2 All Scenarios.xlsx
+Manual Scenarios are present in `Task 2 All Scenarios.xlsx`
 
 Each Feature folders have
 - Feature File
