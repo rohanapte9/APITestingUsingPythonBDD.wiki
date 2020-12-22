@@ -13,9 +13,9 @@ Each Feature folders have
 - Test Data
 
 
-+++++++++++++++++++++++++++++++++++++++++
-     Dependencies
-+++++++++++++++++++++++++++++++++++++++++
+###### Dependencies ######
 - Python 3
 - All the modules mentioned in the requirements.txt
 
+###### How to Run ######
+In order to run all the tests that are present currently out of the box, just run `python RunWithReports.py`
